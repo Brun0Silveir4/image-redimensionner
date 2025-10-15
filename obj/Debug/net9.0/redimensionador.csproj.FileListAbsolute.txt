@@ -1,0 +1,14 @@
+c:\Users\BrunoSilveira\Documents\projetos\dotnet-estudos\redimensionador\bin\Debug\net9.0\redimensionador.exe
+C:\Users\BrunoSilveira\Documents\projetos\dotnet-estudos\redimensionador\bin\Debug\net9.0\redimensionador.deps.json
+C:\Users\BrunoSilveira\Documents\projetos\dotnet-estudos\redimensionador\bin\Debug\net9.0\redimensionador.runtimeconfig.json
+c:\Users\BrunoSilveira\Documents\projetos\dotnet-estudos\redimensionador\bin\Debug\net9.0\redimensionador.dll
+c:\Users\BrunoSilveira\Documents\projetos\dotnet-estudos\redimensionador\bin\Debug\net9.0\redimensionador.pdb
+c:\Users\BrunoSilveira\Documents\projetos\dotnet-estudos\redimensionador\obj\Debug\net9.0\redimensionador.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\BrunoSilveira\Documents\projetos\dotnet-estudos\redimensionador\obj\Debug\net9.0\redimensionador.AssemblyInfoInputs.cache
+c:\Users\BrunoSilveira\Documents\projetos\dotnet-estudos\redimensionador\obj\Debug\net9.0\redimensionador.AssemblyInfo.cs
+c:\Users\BrunoSilveira\Documents\projetos\dotnet-estudos\redimensionador\obj\Debug\net9.0\redimensionador.csproj.CoreCompileInputs.cache
+c:\Users\BrunoSilveira\Documents\projetos\dotnet-estudos\redimensionador\obj\Debug\net9.0\redimensionador.dll
+c:\Users\BrunoSilveira\Documents\projetos\dotnet-estudos\redimensionador\obj\Debug\net9.0\refint\redimensionador.dll
+c:\Users\BrunoSilveira\Documents\projetos\dotnet-estudos\redimensionador\obj\Debug\net9.0\redimensionador.pdb
+C:\Users\BrunoSilveira\Documents\projetos\dotnet-estudos\redimensionador\obj\Debug\net9.0\redimensionador.genruntimeconfig.cache
+C:\Users\BrunoSilveira\Documents\projetos\dotnet-estudos\redimensionador\obj\Debug\net9.0\ref\redimensionador.dll
