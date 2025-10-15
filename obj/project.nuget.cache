@@ -1,8 +1,11 @@
 {
   "version": 2,
-  "dgSpecHash": "ojdyHBOwMiM=",
+  "dgSpecHash": "tZNBIIc7JAQ=",
   "success": true,
-  "projectFilePath": "C:\\Users\\BrunoSilveira\\Documents\\projetos\\dotnet-estudos\\redimensionador\\redimensionador.csproj",
-  "expectedPackageFiles": [],
+  "projectFilePath": "C:\\Users\\tiran\\OneDrive\\Documentos\\Projetos\\.net-projects\\image-redimensionner\\redimensionador.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\tiran\\.nuget\\packages\\microsoft.win32.systemevents\\9.0.10\\microsoft.win32.systemevents.9.0.10.nupkg.sha512",
+    "C:\\Users\\tiran\\.nuget\\packages\\system.drawing.common\\9.0.10\\system.drawing.common.9.0.10.nupkg.sha512"
+  ],
   "logs": []
 }

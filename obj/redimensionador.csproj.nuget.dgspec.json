@@ -1,20 +1,20 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\BrunoSilveira\\Documents\\projetos\\dotnet-estudos\\redimensionador\\redimensionador.csproj": {}
+    "C:\\Users\\tiran\\OneDrive\\Documentos\\Projetos\\.net-projects\\image-redimensionner\\redimensionador.csproj": {}
   },
   "projects": {
-    "C:\\Users\\BrunoSilveira\\Documents\\projetos\\dotnet-estudos\\redimensionador\\redimensionador.csproj": {
+    "C:\\Users\\tiran\\OneDrive\\Documentos\\Projetos\\.net-projects\\image-redimensionner\\redimensionador.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\BrunoSilveira\\Documents\\projetos\\dotnet-estudos\\redimensionador\\redimensionador.csproj",
+        "projectUniqueName": "C:\\Users\\tiran\\OneDrive\\Documentos\\Projetos\\.net-projects\\image-redimensionner\\redimensionador.csproj",
         "projectName": "redimensionador",
-        "projectPath": "C:\\Users\\BrunoSilveira\\Documents\\projetos\\dotnet-estudos\\redimensionador\\redimensionador.csproj",
-        "packagesPath": "C:\\Users\\BrunoSilveira\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\BrunoSilveira\\Documents\\projetos\\dotnet-estudos\\redimensionador\\obj\\",
+        "projectPath": "C:\\Users\\tiran\\OneDrive\\Documentos\\Projetos\\.net-projects\\image-redimensionner\\redimensionador.csproj",
+        "packagesPath": "C:\\Users\\tiran\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\tiran\\OneDrive\\Documentos\\Projetos\\.net-projects\\image-redimensionner\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "C:\\Users\\BrunoSilveira\\AppData\\Roaming\\NuGet\\NuGet.Config"
+          "C:\\Users\\tiran\\AppData\\Roaming\\NuGet\\NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net9.0"
@@ -43,6 +43,12 @@
       "frameworks": {
         "net9.0": {
           "targetAlias": "net9.0",
+          "dependencies": {
+            "System.Drawing.Common": {
+              "target": "Package",
+              "version": "[9.0.10, )"
+            }
+          },
           "imports": [
             "net461",
             "net462",
